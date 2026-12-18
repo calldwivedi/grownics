@@ -66,3 +66,9 @@ Run local mocked API tests: `npm test`. Local development with real DB configura
 - Each enquiry is saved to the list `grownics:v1:enquiries` with its generated reference and UTC timestamp. Dashboard displays India time.
 - Current version is intended for a small coming-soon enquiry inbox. No email notifications, file uploads, editing or deletion interface are included. Redis is a durable datastore here, not a filesystem; monitor quotas, back up enquiries, and define a retention/deletion policy. Publish a fuller privacy notice before launch if needed. Avoid asking for sensitive personal information in the form.
 - API implementation and test scripts have been exercised locally against an in-memory mock. Real Upstash connection, Vercel deployment, DNS and browser rendering must be verified after configuring your account. No external account credentials were accessed.
+
+## Modern homepage update
+
+The public coming-soon page now includes a marketplace-inspired hero, indoor plants, balcony growing kits and garden essentials collections. These are prospective categories, not live stock. The imagery is AI-generated and illustrative. Collection links prefill enquiries. The admin login is intentionally absent from public navigation; authorized staff can use /admin directly. Existing API routes, database environment variables and login credentials are unchanged.
+
+If upgrading a deployed copy of this exact project, replace only public/index.html and add public/assets/home.css, home.js and the four plant-*.webp images. Keep your existing .env files and .git directory. The original logo.webp remains unchanged.

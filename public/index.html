@@ -1,6 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Grownics is coming soon. Send us an enquiry about home gardening and organic growing products."><title>Grownics | Grow something good</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/enquiry.js" defer></script></head>
-<body><header class="site-header"><a href="/" aria-label="Grownics home"><img src="/assets/logo.webp" alt="Grownics" class="logo"></a><a class="header-link" href="mailto:grownics26@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></header>
-<main class="landing"><section class="intro"><div class="flag"><i></i> COMING SOON</div><h1>Grow something <em>good.</em></h1><p class="lead">A greener home starts here. We’re getting ready to bring you thoughtfully selected gardening essentials, growing kits and more.</p><div class="intro-note"><span class="sprout" aria-hidden="true">✳</span><div><strong>Let's grow together.</strong><p>Have a question about our products or a business enquiry? We'd love to hear from you.</p></div></div></section>
-<section class="form-card" aria-labelledby="form-title"><h2 id="form-title">Send an enquiry</h2><p class="muted">Leave your details and our team will be in touch.</p><form id="enquiry-form"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required maxlength="100"><div class="two"><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></div><div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required maxlength="25"></div></div><label for="message">Your enquiry</label><textarea id="message" name="message" rows="4" placeholder="Tell us what you're looking for..." required maxlength="2000"></textarea><div class="trap" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><label class="consent"><input type="checkbox" name="consent" required><span>I agree that Grownics may use these details to respond to my enquiry.</span></label><button type="submit" class="primary">Submit enquiry <span aria-hidden="true">→</span></button><p id="form-status" class="status" role="status" aria-live="polite"></p></form></section></main>
-<footer><span>© <span id="year">2026</span> Grownics</span><a href="mailto:grownics26@gmail.com">grownics26@gmail.com</a><a class="admin-link" href="/admin">Admin login</a></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Grownics — discover plants, pots, organic gardening essentials and balcony growing kits. Launching soon. Send us an enquiry.">
+<meta name="theme-color" content="#173c2b">
+<title>Grownics — Your greener everyday</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/home.css">
+<script src="/assets/enquiry.js" defer></script>
+<script src="/assets/home.js" defer></script>
+</head>
+<body class="market-home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="announcement">A new destination for plant lovers is taking root. <a href="#enquire">Get in touch <span aria-hidden="true">→</span></a></div>
+<header class="market-header">
+  <div class="market-nav">
+    <a class="brand" href="/" aria-label="Grownics home"><img src="/assets/logo.webp" alt="Grownics" width="2048" height="682"></a>
+    <nav aria-label="Main navigation"><a href="#collections">Collections</a><a href="#about">Our story</a><a href="#enquire">Contact</a></nav>
+    <a class="nav-action" href="#enquire">Send enquiry <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="market-hero content-width" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> Coming soon</p>
+      <h1 id="hero-title">A little more <em>green.</em><br>A lot more life.</h1>
+      <p>Discover plants, growing kits and thoughtfully selected gardening essentials for every kind of space.</p>
+      <div class="hero-actions"><a class="shop-button" href="#collections">Explore collections <span aria-hidden="true">→</span></a><a class="plain-link" href="#enquire">Talk to us <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-detail"><span class="mini-leaf" aria-hidden="true">✳</span><span>For plant parents, curious beginners and everyone in between.</span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="/assets/plant-hero.webp" alt="Sunlit balcony filled with lush potted plants" width="625" height="625" fetchpriority="high">
+      <div class="photo-label"><span>Grow at home</span><strong>Make room for nature.</strong></div>
+    </div>
+  </section>
+  <section class="collections content-width" id="collections">
+    <div class="section-heading"><div><p class="overline">Find your green</p><h2>Grow your way.</h2></div><p>Our upcoming collections bring the joy of gardening a little closer to home.</p></div>
+    <div class="category-grid">
+      <a class="category-card" href="#enquire" data-interest="Indoor plants">
+        <div class="category-image"><img src="/assets/plant-indoor.webp" alt="Monstera and snake plants in contemporary pots" loading="lazy" width="625" height="625"></div>
+        <div class="category-copy"><div><h3>Indoor plants</h3><p>Living greens for your favourite corners.</p></div><span class="category-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="category-card" href="#enquire" data-interest="Balcony growing kits">
+        <div class="category-image"><img src="/assets/plant-balcony.webp" alt="Herbs and vegetables growing in terracotta balcony planters" loading="lazy" width="625" height="625"></div>
+        <div class="category-copy"><div><h3>Grow your own</h3><p>Seeds, herbs and balcony growing kits.</p></div><span class="category-arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="category-card" href="#enquire" data-interest="Gardening essentials and supplies">
+        <div class="category-image"><img src="/assets/plant-essentials.webp" alt="Gardening tools, seedling trays, soil and planters" loading="lazy" width="625" height="625"></div>
+        <div class="category-copy"><div><h3>Garden essentials</h3><p>Pots, soil, tools and plant care.</p></div><span class="category-arrow" aria-hidden="true">↗</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="story" id="about">
+    <div class="content-width story-inner"><div><p class="overline">Rooted in everyday living</p><h2>Every space has room to grow.</h2></div><p>Whether you're starting with a single pot or dreaming of a flourishing kitchen garden, Grownics is being built to make home gardening more approachable, inspiring and enjoyable.</p></div>
+  </section>
+  <section class="market-enquiry content-width" id="enquire">
+    <div class="enquiry-intro"><p class="overline">Let's connect</p><h2>Good things<br>are growing.</h2><p>Have a question about our upcoming collections, wholesale opportunities or your gardening needs? Leave us a message and our team will get in touch.</p><a class="email-link" href="mailto:grownics26@gmail.com">grownics26@gmail.com <span aria-hidden="true">↗</span></a></div>
+    <section class="form-card" aria-labelledby="form-title">
+      <h2 id="form-title">Send an enquiry</h2><p class="muted">Tell us a little about what you're looking for.</p>
+      <form id="enquiry-form">
+        <label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required maxlength="100">
+        <div class="two"><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"></div><div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required maxlength="25"></div></div>
+        <label for="message">Your enquiry</label><textarea id="message" name="message" rows="4" placeholder="Tell us what you're looking for..." required maxlength="2000"></textarea>
+        <div class="trap" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="consent"><input type="checkbox" name="consent" required><span>I agree that Grownics may use these details to respond to my enquiry.</span></label>
+        <button type="submit" class="primary">Submit enquiry <span aria-hidden="true">→</span></button>
+        <p id="form-status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </section>
+</main>
+<footer class="market-footer"><div class="content-width footer-inner"><div><a href="/" aria-label="Grownics home"><img src="/assets/logo.webp" alt="Grownics" width="2048" height="682"></a><p>Grow something good.</p></div><nav aria-label="Footer navigation"><a href="#collections">Collections</a><a href="#about">Our story</a><a href="#enquire">Contact</a></nav><p>© <span id="year">2026</span> Grownics</p></div></footer>
+</body>
+</html>

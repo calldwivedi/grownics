@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-interest]').forEach(link=>link.addEventListener('click',()=>{const message=document.querySelector('#message');if(!message.value.trim()||message.value.startsWith('I am interested in ')){message.value='I am interested in '+link.dataset.interest+'. Please share more details.';}}));
